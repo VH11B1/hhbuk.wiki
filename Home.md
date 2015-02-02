@@ -19,19 +19,27 @@ Je kan ook Git(hub) plugin in Intellij gebruiken.
 9. Change Destination folder -> Clone
 
 
-# Intellij
+# IntelliJ
 
 _Download Java 8 JDK als je dat nog niet gedaan hebt_
+_Download Intellij IDEA Ultimate_
 
 1. File -> Import Project -> Selecteer hhbuk folder
 2. "Create project from model" -> Maven
-3. Selecteer "Search for projects recursively", "import maven projects automatically", "Create Intellij IDEA modules for aggregator projects", "Keep source and test folders on reimport", "Exclude Build Directory", "Use Maven Output Directoires"
+3. Selecteer "Search for projects recursively", "import maven projects automatically", "Create IntelliJ IDEA modules for aggregator projects", "Keep source and test folders on reimport", "Exclude Build Directory", "Use Maven Output Directoires"
 4. (Optioneel) selecteer bij "Automatically download" documentation en/of sources
 6. Next -> Selecteer alle maven projects 
 7. Next -> Selecteer Java 1.8
 8. Next -> Finish
 
 Nu gaat die alle dependencies binnenhalen etc dus kan die even bezig zijn.
+
+Na een tijdje zou die moeten aangeven "Spring framework files detected", Druk op configure -> OK.
+
+Nu geeft die errors dat die methodes niet kan vinden, ga naar Settings -> Plugins -> Browse Repositories -> Zoek op "Lombok" -> Install & Restart IntelliJ.
+
+## Deployment
+
 
 
 
