@@ -48,7 +48,8 @@ Nu geeft die errors dat die methodes niet kan vinden, ga naar Settings -> Plugin
 5. Geef je server een naam
 6. Druk naast Application Server op "Configure"
 7. Selecteer Tomcat Home
-8. Browser naar je Tomcat folder (bijv F:\xampp\tomcat\)
+8. Browser naar je Tomcat folder (bijv F:\xampp\tomcat\) en druk op OK
+9. Bij VM options: _-Xmx1024m -Xss192k -XX:MaxPermSize=256m -Dinsight-max-frames=6000_
 9. Sluit de vensters door op OK te drukken
 
 
