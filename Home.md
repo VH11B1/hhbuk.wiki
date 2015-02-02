@@ -27,7 +27,7 @@ _Download Intellij IDEA Ultimate_
 
 1. File -> Import Project -> Selecteer hhbuk folder
 2. "Create project from model" -> Maven
-3. Selecteer "Search for projects recursively", "import maven projects automatically", "Create IntelliJ IDEA modules for aggregator projects", "Keep source and test folders on reimport", "Exclude Build Directory", "Use Maven Output Directoires"
+3. Selecteer "Search for projects recursively", "import maven projects automatically", "Create IntelliJ IDEA modules for aggregator projects", "Keep source and test folders on reimport", "Exclude Build Directory", "Use Maven Output Directories"
 4. (Optioneel) selecteer bij "Automatically download" documentation en/of sources
 6. Next -> Selecteer alle maven projects 
 7. Next -> Selecteer Java 1.8
