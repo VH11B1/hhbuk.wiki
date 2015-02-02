@@ -22,6 +22,7 @@ Je kan ook Git(hub) plugin in Intellij gebruiken.
 # IntelliJ
 
 _Download Java 8 JDK als je dat nog niet gedaan hebt_
+
 _Download Intellij IDEA Ultimate_
 
 1. File -> Import Project -> Selecteer hhbuk folder
@@ -38,7 +39,30 @@ Na een tijdje zou die moeten aangeven "Spring framework files detected", Druk op
 
 Nu geeft die errors dat die methodes niet kan vinden, ga naar Settings -> Plugins -> Browse Repositories -> Zoek op "Lombok" -> Install & Restart IntelliJ.
 
+## TomCat
+
+1. Install TomCat (Xampp heeft Tomcat, start het niet!)
+2. Run -> Edit Configurations
+3. Druk op het + teken
+4. Selecteer Tomcat Server -> Local
+5. Geef je server een naam
+6. Druk naast Application Server op "Configure"
+7. Selecteer Tomcat Home
+8. Browser naar je Tomcat folder (bijv F:\xampp\tomcat\)
+9. Sluit de vensters door op OK te drukken
+
+
 ## Deployment
+
+_Vergeet niet eerst je Database gegevens aan te passen (zie src/main/resources/datasource-jpa-tx.xml)_
+
+1. Druk op Run
+2. Selecteer de Tomcat Server
+3. Run
+
+
+
+
 
 
 
